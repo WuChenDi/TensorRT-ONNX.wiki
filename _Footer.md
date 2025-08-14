@@ -1,11 +1,11 @@
+```bash
+
 python3 -m venv venv
 
-启动
-
+# 启动
 source venv/bin/activate  # Windows 用 . ./venv/Scripts/activate
 
-退出 Python 虚拟环境
-
+# 退出 Python 虚拟环境
 deactivate
 
 
@@ -43,3 +43,5 @@ python3 export_onnx.py -t resnet -d ./output/
 
 # 导出 MobileNetV3 模型
 python export_onnx.py -t mobilenet -d ./output/
+
+```
